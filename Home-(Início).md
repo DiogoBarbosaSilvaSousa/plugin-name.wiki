@@ -1,2 +1,3 @@
-Este arcabouço para a construção de um plugin Wordpress é baseado nas recomendações em [https://developer.wordpress.org/plugins/plugin-basics/best-practices/](https://developer.wordpress.org/plugins/plugin-basics/best-practices/) e a estrutura foi baseado no 
+Este arcabouço para a construção de um plugin [Wordpress](https://br.wordpress.org/) é baseado nas recomendações em [https://developer.wordpress.org/plugins/plugin-basics/best-practices/](https://developer.wordpress.org/plugins/plugin-basics/best-practices/) e a estrutura foi baseado no:
+
 [WordPress Plugin Boilerplate](https://github.com/tommcfarlin/WordPress-Plugin-Boilerplate) : A foundation for WordPress Plugin Development that aims to provide a clear and consistent guide for building your plugins.

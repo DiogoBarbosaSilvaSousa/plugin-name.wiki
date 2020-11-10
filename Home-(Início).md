@@ -2,4 +2,4 @@ Este arcabouço para a construção de um plugin [Wordpress](https://br.wordpres
 
 [WordPress Plugin Boilerplate](https://github.com/tommcfarlin/WordPress-Plugin-Boilerplate) : A foundation for WordPress Plugin Development that aims to provide a clear and consistent guide for building your plugins.
 
-Observação: Apesar de ser baseado não é uma cópia idêntica pois optei por uma abordagem mais simplificada onde ofereço a estrutura mas não obrigo a pessoa a utilizar a orientação a objeto que é feita no plugin original. O objetivo é você poder ter um plugin consistente e de fácil manutenção com as funcionalidades bem divididas. 
+**Observação:** Apesar de ser baseado não é uma cópia idêntica pois optei por uma abordagem mais simplificada onde ofereço a estrutura mas não obrigo a pessoa a utilizar a orientação a objeto que é feita no plugin original. O objetivo é você poder ter um plugin consistente e de fácil manutenção com as funcionalidades bem divididas. 
